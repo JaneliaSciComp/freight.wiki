@@ -21,7 +21,7 @@ s3cp.py [OPTIONS] SOURCE_PATHS...
 
 --description-tag: description tag **REQUIRED**
 
---dryrun: if selected, will display file names, but not actually upload them to S3
+--dryrun: Optional - if selected, will display file names, but not actually upload them to S3
 
 ## Examples
 Test upload files from two local directories to the janelia-flylight-imagery-dev bucket:
