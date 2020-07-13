@@ -1,6 +1,14 @@
 # s3cp.py
 Upload files from local directory to AWS S3
 
+## Setup
+You'll need to install the required libraries:
+
+```bash
+pip install -r requirements.txt
+pip install dask[bag] --upgrade
+```
+
 ## Usage
 s3cp.py [OPTIONS] SOURCE_PATHS...
 
