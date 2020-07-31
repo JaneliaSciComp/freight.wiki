@@ -1,5 +1,5 @@
 # s3cp.py
-Upload files from local directory to AWS S3.
+Upload files from local directories to AWS S3.
 This program respects the AWS_PROFILE variable, or you can use the --profile parameter.
 
 ## Setup
