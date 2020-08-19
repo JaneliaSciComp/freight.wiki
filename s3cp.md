@@ -11,28 +11,35 @@ pip install dask[bag] --upgrade
 ```
 
 ## Usage
-s3cp.py [OPTIONS] SOURCE_PATHS...
+s3cp.py [OPTIONS] [SOURCE_PATHS...]
 
 ## Options
---bucket: S3 bucket **REQUIRED**
+--bucket: S3 bucket
 
 --workers: number of workers (defaults to 8)
 
+--order: order file containing files to upload
+
 --endswith: Optional suffix to filter local files
 
---version-tag: version tag **REQUIRED**
+--version-tag: version tag
 
---stage-tag: stage tag **REQUIRED**
+--stage-tag: stage tag
 
---developer-tag: developer tag **REQUIRED**
+--developer-tag: developer tag
 
---project-tag: project tag **REQUIRED**
+--project-tag: project tag
 
---description-tag: description tag **REQUIRED**
+--description-tag: description tag
 
 --profile: Optional - if selected, will use specified profile
 
 --dryrun: Optional - if selected, will display file names, but not actually upload them to S3
+
+Note that either **--order**, or **SOURCE_PATHS** and **--buckets** are required.
+If an order file is specified, it should be a tab-delimited file containing complete source path and destination bucket/key:
+gen1_mcfo/BJD_100A01_AE_01-20170929_62_B1-40x-Brain-CH1_CDM.png	janelia-flylight-color-dep
+th-dev/FlyLight_Gen1_MCFO/VT000353-20170929_62_B1-GAL4-f-40x-brain-CDM_1.png
 
 ## Examples
 Test upload files from two local directories to the janelia-flylight-imagery-dev bucket:
