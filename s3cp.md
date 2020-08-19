@@ -38,8 +38,8 @@ s3cp.py [OPTIONS] [SOURCE_PATHS...]
 
 Note that either **--order**, or **SOURCE_PATHS** and **--buckets** are required.
 If an order file is specified, it should be a tab-delimited file containing complete source path and destination bucket/key:
-gen1_mcfo/BJD_100A01_AE_01-20170929_62_B1-40x-Brain-CH1_CDM.png	janelia-flylight-color-dep
-th-dev/FlyLight_Gen1_MCFO/VT000353-20170929_62_B1-GAL4-f-40x-brain-CDM_1.png
+
+`gen1_mcfo/BJD_100A01_AE_01-20170929_62_B1-40x-Brain-CH1_CDM.png	janelia-flylight-color-depth-dev/FlyLight_Gen1_MCFO/VT000353-20170929_62_B1-GAL4-f-40x-brain-CDM_1.png`
 
 ## Examples
 Test upload files from two local directories to the janelia-flylight-imagery-dev bucket:
